@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+    
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    
+    
+    
+}
+
+ul{
+    list-style: none;
+}
+
+.add-task{
+    border-radius: 50%;
+    padding: 10px;
+    color: white;
+    background-color: green;
+}
+
+.task-item{
+    color: gray;
+}
+
+.delete{
+    background-color: orangered;
+}
