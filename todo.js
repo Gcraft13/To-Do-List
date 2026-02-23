@@ -9,6 +9,8 @@ const inputValue = inputElement.value
 console.log(inputValue)
 
 
+
+
 //Generate Date on Page
 const currentDate = new Date();
 const formattedDate = currentDate.toLocaleDateString();
@@ -28,6 +30,8 @@ function addTask (){
     
 
 }
+
+
 
 function deleteTask(){
     taskList.removeChild(".newListItem")
